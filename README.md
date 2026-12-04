@@ -14,11 +14,11 @@ x install linode-cli
 
 ## Code insight
 
-Total: **26,961** lines of code across **168** files in the top 5 languages.
+Total: **27,021** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 25,435 | 888 | 5,237 | 147 |
+| Python | 25,495 | 892 | 5,247 | 147 |
 | Yaml | 1,173 | 17 | 31 | 15 |
 | Json | 95 | 0 | 0 | 1 |
 | Makefile | 76 | 9 | 21 | 1 |
@@ -33,26 +33,26 @@ Total: **26,961** lines of code across **168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.70.0` (2026-10-28)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 444 · **Forks**: 165 · **Open issues**: 185 · **Contributors**: 61
+- **Stars**: 444 · **Forks**: 165 · **Open issues**: 185 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 686 · **Open PRs**: 16 · **Closed issues**: 174 · **Open issues**: 11 · **Commits**: 1267
+- **Releases**: 70 · **Merged PRs**: 687 · **Open PRs**: 18 · **Closed issues**: 175 · **Open issues**: 10 · **Commits**: 1268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 2 | 3 | 0 | 0 | 3 |
-| last60d | 2026-10-03 | 1 | 9 | 8 | 0 | 0 | 9 |
-| 90d | 2026-09-03 | 2 | 15 | 8 | 0 | 0 | 20 |
-| last180d | 2026-06-05 | 2 | 35 | 9 | 0 | 0 | 38 |
-| 360d | 2025-12-07 | 7 | 87 | 11 | 2 | 3 | 83 |
-| last720d | 2024-12-12 | 20 | 208 | 11 | 5 | 8 | 203 |
+| 30d | 2026-11-04 | 0 | 2 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 10 | 10 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 2 | 16 | 10 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 2 | 36 | 11 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 7 | 88 | 13 | 2 | 3 | 0 |
+| last720d | 2024-12-14 | 20 | 209 | 13 | 6 | 7 | 201 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:40:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:32:07Z._
