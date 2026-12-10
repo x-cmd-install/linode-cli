@@ -47,12 +47,12 @@ Total: **27,021** lines of code across **168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 1 | 6 | 0 | 0 | 4 |
-| last60d | 2026-10-10 | 1 | 10 | 11 | 0 | 0 | 9 |
-| 90d | 2026-09-10 | 2 | 15 | 11 | 0 | 0 | 19 |
-| last180d | 2026-06-12 | 2 | 36 | 11 | 0 | 0 | 39 |
-| 360d | 2025-12-14 | 7 | 88 | 14 | 2 | 3 | 81 |
-| last720d | 2024-12-19 | 20 | 207 | 14 | 6 | 7 | 200 |
+| 30d | 2026-11-10 | 0 | 1 | 6 | 0 | 0 | 4 |
+| last60d | 2026-10-11 | 1 | 10 | 11 | 0 | 0 | 9 |
+| 90d | 2026-09-11 | 2 | 14 | 11 | 0 | 0 | 19 |
+| last180d | 2026-06-13 | 2 | 36 | 11 | 0 | 0 | 39 |
+| 360d | 2025-12-15 | 7 | 88 | 14 | 2 | 3 | 81 |
+| last720d | 2024-12-20 | 20 | 206 | 14 | 6 | 7 | 200 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:25:45Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:19:40Z._
