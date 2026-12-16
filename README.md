@@ -37,22 +37,22 @@ Total: **27,030** lines of code across **168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 446 · **Forks**: 167 · **Open issues**: 185 · **Contributors**: 63
+- **Stars**: 448 · **Forks**: 167 · **Open issues**: 185 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 688 · **Open PRs**: 18 · **Closed issues**: 175 · **Open issues**: 10 · **Commits**: 1269
+- **Releases**: 70 · **Merged PRs**: 688 · **Open PRs**: 19 · **Closed issues**: 175 · **Open issues**: 10 · **Commits**: 1269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 5 | 0 | 0 | 4 |
-| last60d | 2026-10-16 | 1 | 9 | 9 | 0 | 0 | 8 |
-| 90d | 2026-09-16 | 2 | 14 | 10 | 0 | 0 | 11 |
-| last180d | 2026-06-18 | 2 | 37 | 10 | 0 | 0 | 40 |
-| 360d | 2025-12-20 | 6 | 88 | 13 | 2 | 3 | 82 |
-| last720d | 2024-12-25 | 20 | 207 | 13 | 6 | 7 | 201 |
+| 30d | 2026-11-16 | 0 | 1 | 6 | 0 | 0 | 4 |
+| last60d | 2026-10-17 | 1 | 9 | 10 | 0 | 0 | 8 |
+| 90d | 2026-09-17 | 2 | 14 | 11 | 0 | 0 | 11 |
+| last180d | 2026-06-19 | 2 | 37 | 11 | 0 | 0 | 40 |
+| 360d | 2025-12-21 | 6 | 88 | 14 | 2 | 3 | 82 |
+| last720d | 2024-12-26 | 20 | 207 | 14 | 6 | 7 | 201 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:12:17Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:39:31Z._
