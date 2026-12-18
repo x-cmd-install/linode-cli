@@ -14,11 +14,11 @@ x install linode-cli
 
 ## Code insight
 
-Total: **27,030** lines of code across **168** files in the top 5 languages.
+Total: **27,431** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 25,504 | 892 | 5,251 | 147 |
+| Python | 25,905 | 896 | 5,327 | 147 |
 | Yaml | 1,173 | 17 | 31 | 15 |
 | Json | 95 | 0 | 0 | 1 |
 | Makefile | 76 | 9 | 21 | 1 |
@@ -32,27 +32,27 @@ Total: **27,030** lines of code across **168** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v5.70.0` (2026-10-28)
-- **Last commit**: 2026-12-15
+- **Latest**: `v5.71.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 448 · **Forks**: 168 · **Open issues**: 185 · **Contributors**: 63
+- **Stars**: 448 · **Forks**: 168 · **Open issues**: 185 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 688 · **Open PRs**: 20 · **Closed issues**: 175 · **Open issues**: 10 · **Commits**: 1269
+- **Releases**: 71 · **Merged PRs**: 692 · **Open PRs**: 17 · **Closed issues**: 176 · **Open issues**: 9 · **Commits**: 1272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 1 | 7 | 0 | 0 | 4 |
-| last60d | 2026-10-18 | 1 | 9 | 11 | 0 | 0 | 8 |
-| 90d | 2026-09-18 | 2 | 13 | 12 | 0 | 0 | 11 |
-| last180d | 2026-06-20 | 2 | 37 | 12 | 0 | 0 | 40 |
-| 360d | 2025-12-22 | 6 | 88 | 15 | 2 | 3 | 82 |
-| last720d | 2024-12-27 | 20 | 207 | 15 | 5 | 7 | 201 |
+| 30d | 2026-11-18 | 1 | 4 | 5 | 0 | 0 | 7 |
+| last60d | 2026-10-19 | 2 | 12 | 8 | 0 | 0 | 11 |
+| 90d | 2026-09-19 | 2 | 17 | 9 | 0 | 0 | 14 |
+| last180d | 2026-06-21 | 3 | 41 | 9 | 0 | 0 | 43 |
+| 360d | 2025-12-23 | 7 | 92 | 12 | 3 | 2 | 85 |
+| last720d | 2024-12-28 | 21 | 211 | 12 | 6 | 6 | 204 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:37:30Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:50:23Z._
