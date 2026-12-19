@@ -14,11 +14,11 @@ x install linode-cli
 
 ## Code insight
 
-Total: **27,431** lines of code across **168** files in the top 5 languages.
+Total: **27,864** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 25,905 | 896 | 5,327 | 147 |
+| Python | 26,338 | 897 | 5,407 | 147 |
 | Yaml | 1,173 | 17 | 31 | 15 |
 | Json | 95 | 0 | 0 | 1 |
 | Makefile | 76 | 9 | 21 | 1 |
@@ -32,27 +32,27 @@ Total: **27,431** lines of code across **168** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v5.71.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Latest**: `v5.72.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 448 · **Forks**: 168 · **Open issues**: 185 · **Contributors**: 64
+- **Stars**: 448 · **Forks**: 168 · **Open issues**: 186 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 692 · **Open PRs**: 17 · **Closed issues**: 176 · **Open issues**: 9 · **Commits**: 1272
+- **Releases**: 72 · **Merged PRs**: 695 · **Open PRs**: 17 · **Closed issues**: 177 · **Open issues**: 9 · **Commits**: 1274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 4 | 5 | 0 | 0 | 7 |
-| last60d | 2026-10-19 | 2 | 12 | 8 | 0 | 0 | 11 |
-| 90d | 2026-09-19 | 2 | 17 | 9 | 0 | 0 | 14 |
-| last180d | 2026-06-21 | 3 | 41 | 9 | 0 | 0 | 43 |
-| 360d | 2025-12-23 | 7 | 92 | 12 | 3 | 2 | 85 |
-| last720d | 2024-12-28 | 21 | 211 | 12 | 6 | 6 | 204 |
+| 30d | 2026-11-19 | 2 | 6 | 6 | 1 | 0 | 9 |
+| last60d | 2026-10-20 | 3 | 14 | 9 | 1 | 0 | 13 |
+| 90d | 2026-09-20 | 3 | 20 | 9 | 1 | 0 | 16 |
+| last180d | 2026-06-22 | 4 | 44 | 9 | 1 | 0 | 45 |
+| 360d | 2025-12-24 | 8 | 95 | 12 | 4 | 2 | 87 |
+| last720d | 2024-12-29 | 22 | 214 | 12 | 7 | 6 | 206 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:50:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:35:50Z._
