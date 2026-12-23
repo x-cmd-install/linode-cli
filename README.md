@@ -37,7 +37,7 @@ Total: **27,864** lines of code across **168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 447 · **Forks**: 168 · **Open issues**: 186 · **Contributors**: 65
+- **Stars**: 447 · **Forks**: 169 · **Open issues**: 186 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **27,864** lines of code across **168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 6 | 7 | 1 | 0 | 7 |
-| last60d | 2026-10-23 | 3 | 14 | 10 | 1 | 0 | 11 |
-| 90d | 2026-09-23 | 3 | 20 | 10 | 1 | 0 | 16 |
-| last180d | 2026-06-25 | 4 | 44 | 10 | 1 | 0 | 45 |
-| 360d | 2025-12-27 | 8 | 95 | 13 | 4 | 2 | 87 |
-| last720d | 2025-01-01 | 22 | 208 | 13 | 7 | 6 | 205 |
+| 30d | 2026-11-23 | 2 | 6 | 7 | 1 | 0 | 7 |
+| last60d | 2026-10-24 | 3 | 14 | 10 | 1 | 0 | 11 |
+| 90d | 2026-09-24 | 3 | 20 | 10 | 1 | 0 | 16 |
+| last180d | 2026-06-26 | 4 | 44 | 10 | 1 | 0 | 45 |
+| 360d | 2025-12-28 | 8 | 95 | 13 | 4 | 2 | 87 |
+| last720d | 2025-01-02 | 22 | 208 | 13 | 7 | 6 | 205 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:31:58Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:53:23Z._
