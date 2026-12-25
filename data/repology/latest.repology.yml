@@ -2,8 +2,8 @@
   srcname: linode-cli
   binname: linode-cli
   visiblename: linode-cli
-  version: 5.70.0
-  origversion: 5.70.0-1
+  version: 5.72.0
+  origversion: 5.72.0-1
   status: newest
   summary: Linode API wrapper
   maintainers:
@@ -79,7 +79,7 @@
 - repo: gentoo
   srcname: app-admin/linode-cli
   visiblename: app-admin/linode-cli
-  version: 5.70.0
+  version: 5.72.0
   origversion: null
   status: newest
   summary: Official command-line interface for interacting with the Linode API
@@ -93,7 +93,21 @@
 - repo: gentoo
   srcname: app-admin/linode-cli
   visiblename: app-admin/linode-cli
-  version: 5.69.0
+  version: 5.70.0
+  origversion: null
+  status: legacy
+  summary: Official command-line interface for interacting with the Linode API
+  maintainers:
+    - ceamac@gentoo.org
+    - xgqt@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - app-admin
+- repo: gentoo
+  srcname: app-admin/linode-cli
+  visiblename: app-admin/linode-cli
+  version: 5.71.0
   origversion: null
   status: legacy
   summary: Official command-line interface for interacting with the Linode API
@@ -107,7 +121,7 @@
 - repo: homebrew
   srcname: linode-cli
   visiblename: linode-cli
-  version: 5.70.0
+  version: 5.72.0
   origversion: null
   status: newest
   summary: CLI for the Linode API
@@ -163,7 +177,7 @@
 - repo: liguros_develop
   srcname: app-admin/linode-cli
   visiblename: app-admin/linode-cli
-  version: 5.69.0
+  version: 5.71.0
   origversion: null
   status: legacy
   summary: Official command-line interface for interacting with the Linode API
@@ -178,6 +192,20 @@
   srcname: app-admin/linode-cli
   visiblename: app-admin/linode-cli
   version: 5.70.0
+  origversion: null
+  status: legacy
+  summary: Official command-line interface for interacting with the Linode API
+  maintainers:
+    - ceamac@gentoo.org
+    - xgqt@gentoo.org
+  licenses:
+    - BSD
+  categories:
+    - app-admin
+- repo: liguros_develop
+  srcname: app-admin/linode-cli
+  visiblename: app-admin/linode-cli
+  version: 5.72.0
   origversion: null
   status: newest
   summary: Official command-line interface for interacting with the Linode API
@@ -305,10 +333,35 @@
     - linode-cli-bash-completion
   visiblename: linode-cli
   version: 5.65.0
-  origversion: 5.65.0-1.3
+  origversion: 5.65.0-1.4
   status: outdated
   summary: The Linode command-line interface
   licenses:
     - BSD-3-Clause
   categories:
     - Unspecified
+- repo: vaur
+  srcname: linode-cli
+  binname: linode-cli
+  visiblename: linode-cli
+  version: 5.72.0
+  origversion: 5.72.0-1
+  status: newest
+  summary: Linode API wrapper
+  maintainers:
+    - morgenstern@aur
+  licenses:
+    - Apache-2.0
+    - BSD-3-Clause
+- repo: vaur
+  srcname: linode-cli-git
+  binname: linode-cli-git
+  visiblename: linode-cli-git
+  version: 5.48.2.r24.gfeecb3a
+  origversion: 5.48.2.r24.gfeecb3a-1
+  status: rolling
+  summary: The Linode Command Line Interface (development version)
+  maintainers:
+    - alex19ep@aur
+  licenses:
+    - BSD
