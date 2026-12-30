@@ -37,7 +37,7 @@ Total: **27,864** lines of code across **168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 447 · **Forks**: 169 · **Open issues**: 186 · **Contributors**: 65
+- **Stars**: 446 · **Forks**: 169 · **Open issues**: 186 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -47,12 +47,22 @@ Total: **27,864** lines of code across **168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 5 | 10 | 1 | 0 | 6 |
-| last60d | 2026-10-30 | 2 | 11 | 13 | 1 | 0 | 10 |
-| 90d | 2026-09-30 | 3 | 20 | 13 | 1 | 0 | 16 |
-| last180d | 2026-07-02 | 4 | 41 | 13 | 1 | 0 | 43 |
-| 360d | 2026-01-03 | 8 | 90 | 16 | 4 | 2 | 87 |
-| last720d | 2025-01-08 | 21 | 206 | 16 | 7 | 6 | 199 |
+| 30d | 2026-11-30 | 2 | 5 | 10 | 1 | 0 | 6 |
+| last60d | 2026-10-31 | 2 | 11 | 13 | 1 | 0 | 10 |
+| 90d | 2026-10-01 | 3 | 19 | 13 | 1 | 0 | 16 |
+| last180d | 2026-07-03 | 4 | 41 | 13 | 1 | 0 | 43 |
+| 360d | 2026-01-04 | 8 | 90 | 16 | 4 | 2 | 87 |
+| last720d | 2025-01-09 | 21 | 206 | 16 | 7 | 6 | 198 |
+
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/linode-cli). **5** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `5.72.0` | ✅ latest |
+| Nix unstable | `5.56.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.65.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for linode-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:36:01Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:59:33Z._
